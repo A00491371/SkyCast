@@ -1,50 +1,69 @@
-# Welcome to your Expo app 👋
+# SkyCast - Weather Application
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A modern React Native weather application built with Expo, featuring real-time weather data, location-based forecasts, and the ability to save favorite locations.
 
-## Get started
+## Features
 
-1. Install dependencies
+1.  **Current Location Weather**: Automatically detects your location and displays real-time weather conditions including temperature, wind speed, and weather description.
+2.  **City Search**: Search for any city worldwide using the Open-Meteo Geocoding API and view its current weather.
+3.  **Favorites Management**: Save up to 5 favorite locations for quick access. Each favorite displays live weather data.
+4.  **Data Persistence**: All saved favorites are stored locally using SQLite and persist across app sessions.
+5.  **Dark Theme**: Beautiful midnight-themed UI with smooth animations and modern design.
 
-   ```bash
-   npm install
-   ```
+## Setup Instructions
 
-2. Start the app
+1.  **Clone the Repository**:
+    ```bash
+    git clone <repository-url>
+    cd SkyCast
+    ```
 
-   ```bash
-   npx expo start
-   ```
+2.  **Install Dependencies**:
+    ```bash
+    npm install
+    ```
 
-In the output, you'll find options to open the app in a
+3.  **Run the Application**:
+    *   **iOS Simulator**:
+        ```bash
+        npm run ios
+        ```
+    *   **Android Emulator**:
+        ```bash
+        npm run android
+        ```
+    *   **Physical Device (Expo Go)**:
+        ```bash
+        npm start
+        ```
+        Scan the QR code with Expo Go app on your device.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Technical Details
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+*   **Weather API**: Uses [Open-Meteo API](https://open-meteo.com/) for weather forecasts and geocoding services. No API key required.
+*   **Database**: SQLite database (`skycast.db`) for storing favorite locations with automatic schema creation.
+*   **Location Services**: `expo-location` for accessing device GPS coordinates.
+*   **Icons**: SF Symbols on iOS with Material Icons fallback for Android and web.
 
-## Get a fresh project
+## Testing
 
-When you're ready, run:
+This application has been tested on:
+*   **iOS Simulator**: iPhone 15 Pro (iOS 17.0)
+*   **Android Emulator**: Pixel 6 (API 33)
+*   **Physical Devices**: Verified using Expo Go on both iOS and Android
 
-```bash
-npm run reset-project
-```
+## Project Structure
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+*   `app/(tabs)/` - Main application screens (Home, Search, Favorites)
+*   `lib/database.ts` - SQLite database management module
+*   `components/` - Reusable UI components
 
-## Learn more
+## Technologies Used
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+*   React Native with Expo SDK 54
+*   TypeScript
+*   Expo Router for navigation
+*   Expo Location for GPS access
+*   Expo SQLite for local storage
+*   Axios for HTTP requests
+*   Material Icons / SF Symbols
