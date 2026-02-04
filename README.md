@@ -10,6 +10,34 @@ A modern React Native weather application built with Expo, featuring real-time w
 4.  **Data Persistence**: All saved favorites are stored locally using SQLite and persist across app sessions.
 5.  **Dark Theme**: Beautiful midnight-themed UI with smooth animations and modern design.
 
+## Screenshots
+
+<table>
+<tr>
+<td align="center">
+<img src="assets/images/home-screen.jpeg" alt="Home Screen" width="250"/>
+<br/>
+<b>Home Screen</b>
+<br/>
+Current location weather
+</td>
+<td align="center">
+<img src="assets/images/search-screen.jpeg" alt="Search Screen" width="250"/>
+<br/>
+<b>Search Screen</b>
+<br/>
+Search any city worldwide
+</td>
+<td align="center">
+<img src="assets/images/saved-screen.jpeg" alt="Favorites Screen" width="250"/>
+<br/>
+<b>Favorites Screen</b>
+<br/>
+Manage saved locations
+</td>
+</tr>
+</table>
+
 ## Setup Instructions
 
 1.  **Clone the Repository**:
